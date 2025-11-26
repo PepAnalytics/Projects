@@ -1,0 +1,38 @@
+# Общие зависимости для всех проектов портфолио
+# Анализ данных
+pandas==1.5.3
+numpy==1.24.3
+
+# Машинное обучение
+scikit-learn==1.2.2
+scipy==1.10.1
+
+# Визуализация
+matplotlib==3.7.1
+seaborn==0.12.2
+plotly==5.15.0
+
+# Анализ временных рядов
+prophet==1.1.4
+statsmodels==0.14.0
+
+# Веб-разработка
+dash==2.14.1
+dash-bootstrap-components==1.4.2
+
+# Веб-скрапинг
+requests==2.31.0
+beautifulsoup4==4.12.2
+selenium==4.15.0
+lxml==4.9.3
+
+# Работа с данными
+jupyter==1.0.0
+ipykernel==6.25.0
+
+# WebSocket
+websocket-client==1.6.4
+
+# Дополнительные утилиты
+tqdm==4.66.1
+python-dateutil==2.8.2
