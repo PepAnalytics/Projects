@@ -175,10 +175,10 @@ python 8_websocket/websocket_unified.py
 
 ## 📞 Контакты
 
-- **Email:** [your-email@example.com]
-- **LinkedIn:** [your-linkedin-profile]
-- **GitHub:** [your-github-profile]
-- **Telegram:** [your-telegram]
+- **Email:** [parproger94@gmail.com]
+- **LinkedIn:** []
+- **GitHub:** [PepAnalytics]
+- **Telegram:** [@parproger]
 
 ## 📄 Лицензия
 
